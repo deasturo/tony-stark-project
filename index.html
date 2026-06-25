@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stark Industries — Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="arc-reactor-mini">
+        <div class="reactor-ring outer"></div>
+        <div class="reactor-ring middle"></div>
+        <div class="reactor-ring inner"></div>
+        <div class="reactor-core"></div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-line1">Stark</span>
+        <span class="brand-line2">Industries</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-nav="dashboard">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+          <rect x="14" y="14" width="7" height="7" rx="1" />
+        </svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-nav="suits">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5z" />
+          <path d="M2 17l10 5 10-5" />
+          <path d="M2 12l10 5 10-5" />
+        </svg>
+        <span>Suits</span>
+      </a>
+      <a href="#" class="nav-item" data-nav="arsenal">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 6v6l4 2" />
+        </svg>
+        <span>Arsenal</span>
+      </a>
+      <a href="#" class="nav-item" data-nav="missions">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <span>Missions</span>
+      </a>
+      <a href="#" class="nav-item" data-nav="ai-core">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+        </svg>
+        <span>AI Core</span>
+      </a>
+      <a href="#" class="nav-item" data-nav="settings">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="version-info">v3.2.1 · ARC Core</div>
+      <div class="auth-status">Authorized: T. Stark</div>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main-content">
+
+    <!-- JARVIS Status Bar -->
+    <header class="jarvis-bar">
+      <div class="jarvis-left">
+        <span class="status-indicator"></span>
+        <span class="jarvis-label">JARVIS</span>
+        <span class="jarvis-status">Online</span>
+        <span class="status-divider"></span>
+        <span class="system-status">All systems nominal</span>
+      </div>
+      <div class="jarvis-right">
+        <span class="time-display" id="currentTime">00:00:00</span>
+        <span class="date-display" id="currentDate">—</span>
+      </div>
+    </header>
+
+    <!-- Quick Stats Row -->
+    <section class="quick-stats">
+      <div class="stat-card">
+        <span class="stat-value" data-target="52">0</span>
+        <span class="stat-label">Suits</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-target="187">0</span>
+        <span class="stat-label">Missions</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-target="12.4">0</span>
+        <span class="stat-label">Power Output (GW)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-target="14200">0</span>
+        <span class="stat-label">Flight Time (hrs)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-target="89">0</span>
+        <span class="stat-label">R&D Projects</span>
+      </div>
+    </section>
+
+    <!-- Dashboard Grid -->
+    <section class="dashboard-grid">
+
+      <!-- Power Core Stats -->
+      <div class="card power-core">
+        <div class="card-header">
+          <h2 class="card-title">
+            <span class="card-title-icon">⚡</span>
+            Arc Reactor — Power Core
+          </h2>
+          <span class="card-badge">Online</span>
+        </div>
+        <div class="card-body">
+          <div class="power-core-visual">
+            <div class="arc-reactor-large">
+              <div class="reactor-ring outer"></div>
+              <div class="reactor-ring middle"></div>
+              <div class="reactor-ring inner"></div>
+              <div class="reactor-core"></div>
+            </div>
+          </div>
+          <div class="power-stats">
+            <div class="power-stat">
+              <div class="power-stat-header">
+                <span class="power-stat-label">Primary Output</span>
+                <span class="power-stat-value" id="primaryPower">87%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill gold" data-width="87"></div>
+              </div>
+            </div>
+            <div class="power-stat">
+              <div class="power-stat-header">
+                <span class="power-stat-label">Secondary Systems</span>
+                <span class="power-stat-value" id="secondaryPower">63%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill gold" data-width="63"></div>
+              </div>
+            </div>
+            <div class="power-stat">
+              <div class="power-stat-header">
+                <span class="power-stat-label">Reserve Capacity</span>
+                <span class="power-stat-value" id="reservePower">41%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill gold" data-width="41"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission Readiness -->
+      <div class="card mission-readiness">
+        <div class="card-header">
+          <h2 class="card-title">Mission Readiness</h2>
+          <span class="card-badge">Standing By</span>
+        </div>
+        <div class="card-body readiness-body">
+          <div class="readiness-ring-container">
+            <svg class="readiness-ring-svg" viewBox="0 0 160 160" width="180" height="180">
+              <defs>
+                <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#d4a845" />
+                  <stop offset="100%" stop-color="#c0392b" />
+                </linearGradient>
+              </defs>
+              <circle
+                class="ring-bg"
+                cx="80" cy="80" r="68"
+                fill="none"
+                stroke="#1e212e"
+                stroke-width="10"
+              />
+              <circle
+                class="ring-progress"
+                id="readinessRing"
+                cx="80" cy="80" r="68"
+                fill="none"
+                stroke="url(#ringGradient)"
+                stroke-width="10"
+                stroke-linecap="round"
+                stroke-dasharray="427.26"
+                stroke-dashoffset="427.26"
+                transform="rotate(-90, 80, 80)"
+              />
+            </svg>
+            <div class="readiness-ring-text">
+              <span class="readiness-pct" id="readinessPct">0%</span>
+              <span class="readiness-label">Operational</span>
+            </div>
+          </div>
+          <div class="readiness-metrics">
+            <div class="readiness-metric">
+              <span class="metric-value">98%</span>
+              <span class="metric-label">Weapons</span>
+            </div>
+            <div class="readiness-metric">
+              <span class="metric-value">91%</span>
+              <span class="metric-label">Mobility</span>
+            </div>
+            <div class="readiness-metric">
+              <span class="metric-value">87%</span>
+              <span class="metric-label">Defense</span>
+            </div>
+            <div class="readiness-metric">
+              <span class="metric-value">94%</span>
+              <span class="metric-label">AI Sync</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suit Status Cards -->
+      <div class="card suit-status-cards">
+        <div class="card-header">
+          <h2 class="card-title">Suit Status</h2>
+          <span class="card-badge">3 Active</span>
+        </div>
+        <div class="card-body">
+          <div class="suit-grid" id="suitGrid">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Capabilities Grid -->
+      <div class="card capabilities">
+        <div class="card-header">
+          <h2 class="card-title">Capabilities Matrix</h2>
+          <span class="card-badge" id="capabilitiesCount">5/6 Active</span>
+        </div>
+        <div class="card-body">
+          <div class="capabilities-grid" id="capabilitiesGrid">
+            <!-- populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Activity Log -->
+      <div class="card activity-log">
+        <div class="card-header">
+          <h2 class="card-title">Activity Log</h2>
+          <span class="card-badge" id="logCount">Streaming</span>
+        </div>
+        <div class="card-body">
+          <div class="log-container" id="logContainer">
+            <div class="log-entries" id="logEntries">
+              <!-- populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
